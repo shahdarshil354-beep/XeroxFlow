@@ -1,0 +1,12 @@
+{
+  "name": "xeroxflow-desktop",
+  "version": "1.0.0",
+  "description": "XeroxFlow Smart WhatsApp-to-Print Automation Desktop App",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^33.2.0"
+  }
+}

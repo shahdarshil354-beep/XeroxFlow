@@ -1,0 +1,37 @@
+# Secrets & live WhatsApp auth sessions
+wa_bridge/auth_info/
+backend/data/bridge_secret.txt
+*.env
+.env.*
+
+# Runtime customer uploads, previews, virtual tickets, and local DBs
+backend/data/uploads/
+backend/data/previews/
+backend/data/virtual_prints/
+backend/data/xeroxflow.db*
+hub/data/hub.db*
+hub/data/media/
+
+# Dependencies & build caches
+node_modules/
+__pycache__/
+*.pyc
+*.tsbuildinfo
+.pytest_cache/
+build/
+dist/
+release/
+
+# Presentations & demo videos (excluded from repo)
+*.ppt
+*.pptx
+*.odp
+*.key
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.wmv
+*.flv
+*.webm
+*.m4v
